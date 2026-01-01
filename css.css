@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1,
+p {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    background-color: beige;
+}
+
+.infoHeader {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+.inputValue {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.containerMain {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+input {
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 10px 15px;
+    font-size: 16px;
+    font-family: "Roboto Mono", monospace;
+}
+button {
+    display: flex;
+    justify-content: center;
+}
+.buttonMain {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+button {
+    border-radius: 20px;
+    border: 2px seagreen solid;
+    padding: 20px;
+    font-size: 25px;
+    font-family: "Tiro Devanagari Marathi";
+}
+
+#resultElements {
+    font-size: 24px;
+    margin-left: 10px;
+    margin-top: 10px;
+}

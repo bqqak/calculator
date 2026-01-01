@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Calculator</title>
+    <link rel="stylesheet" href="css.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+
+    <header>
+      <div class="titleHeader">
+        <h1>Calculator</h1>
+      </div>
+      <div class="infoHeader">
+        <p>Contact with me</p>
+        <p>Info</p>
+      </div>
+    </header>
+
+    <main>
+      <div class="containerMain">
+          <div class="inputValue">
+              <p>First Value</p>
+              <input class="values">
+          </div>
+          <div class="inputValue">
+              <p>Second Value</p>
+              <input class="values">
+          </div>
+          <div class="inputValue">
+              <p>Operation</p>
+              <input id="operation"/>
+          </div>
+      </div>
+        <div class="buttonMain">
+            <button onclick="getValues()">Calculate</button>
+        </div>
+    </main>
+
+    <script defer src="logic.js"></script>
+
+  </body>
+</html>
